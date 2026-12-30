@@ -1,0 +1,6 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Report</title></head><body><script>
+var h=sessionStorage.getItem("rs.report");
+if(!h){location.replace("./")}else{
+var bar='<style>#rsbar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px 12px max(env(safe-area-inset-bottom),10px);background:rgba(242,242,247,.96);z-index:99}#rsbar button{flex:1;min-height:46px;border:0;border-radius:12px;font:600 16px system-ui;color:#fff;background:#007AFF}#rsbar button+button{background:#30B050}@media print{#rsbar{display:none!important}body{padding-bottom:0!important}}@media screen{body{padding-bottom:90px!important}}</style><div id="rsbar"><button onclick="location.href=\'./\'">\u2039 Voltar</button><button onclick="window.print()">PDF / Imprimir</button></div>';
+var i=h.lastIndexOf("</body>"); document.open(); document.write(h.slice(0,i)+bar+h.slice(i)); document.close();}
+</script></body></html>
